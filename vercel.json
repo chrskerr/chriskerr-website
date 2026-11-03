@@ -3,16 +3,5 @@
 		"env": {
 			"ENABLE_EXPERIMENTAL_COREPACK": "1"
 		}
-	},
-	"headers": [
-		{
-			"source": "/",
-			"headers": [
-				{
-					"key": "cache-control",
-					"value": "public, max-age=604800"
-				}
-			]
-		}
-	]
+	}
 }
