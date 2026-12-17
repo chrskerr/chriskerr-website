@@ -1,21 +1,9 @@
 ---
 import { Image } from 'astro:assets';
 import chris from '../assets/chris.jpeg';
-
-import Tag from 'components/tag.astro';
-import { TagName } from 'data/tag_names';
-
-const tags = Object.values(TagName);
 ---
 
 <section>
-	<header class="md:mb-12">
-		<hgroup class="mb-8">
-			<h1 class="mb-0">Chris Kerr</h1>
-			<p class="text-xl">Senior Software Engineer</p>
-		</hgroup>
-	</header>
-
 	<Image
 		class="rounded-full w-[250px] aspect-square object-cover mb-8"
 		src={chris}
@@ -26,12 +14,21 @@ const tags = Object.values(TagName);
 		loading="eager"
 	/>
 
+	<header>
+		<hgroup class="mb-8">
+			<h1 class="mb-0">Chris Kerr</h1>
+			<p class="text-xl">
+				Looking for Event Operations & Crew Work<br />
+				<span class="text-base">Running & Endurance Events</span>
+			</p>
+		</hgroup>
+	</header>
+
+	<hr class="border-stone-300 w-56 mt-0 mb-8" />
+
 	<div class="mb-8">
 		<p class="mb-0">Sydney, Australia</p>
-		<a href="mailto:chriskerr@me.com">chriskerr@me.com</a>
-	</div>
-
-	<div class="flex flex-wrap gap-2 items-start">
-		{tags.map(tag => <Tag text={tag} />)}
+		<p class="mb-0"><a href="mailto:chriskerr@me.com">chriskerr@me.com</a></p>
+		<p class="mb-0">0468 923 937</p>
 	</div>
 </section>

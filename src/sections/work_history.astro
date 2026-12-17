@@ -1,6 +1,5 @@
 ---
 import Card from 'components/card.astro';
-import Tag from 'components/tag.astro';
 import { work_history } from 'data/work';
 
 const MS_PER_YEAR = 1000 * 60 * 60 * 24 * 365.25;
@@ -23,7 +22,6 @@ const yearsBetween = (from: string, to: string) =>
 					business,
 					business_href,
 					description,
-					tags,
 				}) => (
 					<Card>
 						<small class="uppercase">
@@ -58,13 +56,6 @@ const yearsBetween = (from: string, to: string) =>
 						{description.map(text => (
 							<p>{text}</p>
 						))}
-						{!!tags.length && (
-							<div class="flex gap-2 flex-wrap pt-2">
-								{tags.sort().map(tag => (
-									<Tag text={tag} />
-								))}
-							</div>
-						)}
 					</Card>
 				),
 			)
